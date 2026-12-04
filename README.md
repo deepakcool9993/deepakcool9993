@@ -50,7 +50,7 @@ I work across enterprise banking, travel and hospitality, insurance, and logisti
 
 - 📍 Delhi, India
 - 📧 [deepakcool9993@gmail.com](mailto:deepakcool9993@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/deepakcool9993)
+- 💼 [LinkedIn](https://www.linkedin.com/in/deepak-kumar-292533125/)
 
 ---
 
